@@ -347,16 +347,6 @@
             </t>
         </template>
 
-        <report
-            id="action_report_invoice_custom"
-            model="account.move"
-            string="Custom Invoice"
-            report_type="qweb-pdf"
-            name="muriel_administracion.report_invoice_document_custom"
-            file="muriel_administracion.report_invoice_document_custom"
-            print_report_name="'Invoice - %s' % (object.name)"
-        />
-
         <record id="action_report_invoice_custom" model="ir.actions.report">
             <field name="name">Custom Invoice</field>
             <field name="model">account.move</field>
